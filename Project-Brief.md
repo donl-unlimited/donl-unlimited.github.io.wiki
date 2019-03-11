@@ -1,11 +1,19 @@
 Course name: Web Production
+
 Course number: MTM6330 
+
 Professor: Abhay Sharma
+
 Date submitted: March 11, 2019
+
 Student name: Ochi Ogbuaku Jnr & Student number: 040922768
+
 Student name: Douglas Zhang & Student number: 040865783
+
 Student name: Yen Nhi Vuong & Student number: 040878308
+
 Student name: Lovish Arora & Student number:
+
 
 Project Title: ADC Marketplace
 
