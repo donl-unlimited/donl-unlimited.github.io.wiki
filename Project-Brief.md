@@ -6,7 +6,7 @@ Professor: Abhay Sharma
 
 Date submitted: March 11, 2019
 
-<b>Student name: Ochi Ogbuaku Jnr  040-922-768</b>
+<br>Student name: Ochi Ogbuaku Jnr  040-922-768</br>
 Student name: Douglas Zhang  040-865-783
 Student name: Yen Nhi Vuong  040-878-308
 Student name: Lovish Arora  040-918-932
