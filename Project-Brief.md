@@ -7,17 +7,10 @@ Professor: Abhay Sharma
 Date submitted: March 11, 2019
 
 **Team members**
-* Student name: Ochi Ogbuaku Jnr
-* Student number: 040-922-768
-
-* Student name: Douglas Zhang
-* Student number: 040-865-783
-
-* Student name: Yen Nhi Vuong       
-* Student number: 040-878-308
-
-* Student name: Lovish Arora
-* Student number: 040-918-932
+* Student name: Ochi Ogbuaku Jnr / 040-922-768
+* Student name: Douglas Zhang / 040-865-783
+* Student name: Yen Nhi Vuong / 040-878-308
+* Student name: Lovish Arora / 040-918-932
 
 
 Project Title: ADC Marketplace
