@@ -1,4 +1,4 @@
-Course name: Web Production
+**Course name:** Web Production
 Course number: MTM6330 
 Professor: Abhay Sharma
 Organization Name: DONL Unlimited
