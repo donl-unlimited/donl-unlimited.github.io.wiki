@@ -1,7 +1,7 @@
 **Course name:** Web Production
-Course number: MTM6330 
-Professor: Abhay Sharma
-Organization Name: DONL Unlimited
+**Course number:** MTM6330 
+**Professor:** Abhay Sharma
+**Organization Name:** DONL Unlimited
 
 Date submitted: March 11, 2019
 
@@ -11,7 +11,7 @@ Date submitted: March 11, 2019
 * Student name: Yen Nhi Vuong / 040-878-308
 * Student name: Lovish Arora / 040-918-932
 
-Project Title: ACD Marketplace
+**Project Title:** ACD Marketplace
 
 **Project Summary**
 
