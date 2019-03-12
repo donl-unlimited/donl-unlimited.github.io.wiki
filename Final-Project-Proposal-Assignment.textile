@@ -24,14 +24,21 @@ In line with the brief, DONL Unlimited will build a fully responsive website for
 * provide inexpensive media and design services to small businesses, entrepreneurs or startups and,
 * to have student work for sale for anyone to buy such as illustrations, pre-designed website templates, logos, photography, art etc. 
 
-For this project, we will feature 5 creative work each from the following SMD program:
+For this project, we will feature 5 creative work each from 5 programs of School of Media and Design programs
 * Graphic design
 * Photography
 * Industry music
 * Game development
 * Illustration & concept art 
 
+In total, we will have 4 pages:
+* A home page with an overview of the ACD Marketplace, featured projects etc.
+* List of services that are provided by the students with estimated prices
+* Products Gallery page, showcasing student work for sale
+* Contact Page 
+
 **Project Management Plan:**
 We will use WhatsApp to communicate regularly outside of class. We planned to have a meeting after Monday class every week. We will notify each other right away if there is something wrong. We will kindly help each other out as much as possible.
 
-**Target Audience:** Algonquin College community, entrepreneurs, small businesses and startups 
+**Target Audience:** 
+Algonquin College community, entrepreneurs, small businesses and startups 
